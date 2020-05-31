@@ -1,4 +1,4 @@
-For the developer's convenience, there are several script that help to compile **enroute** for various platforms.
+For the developer's convenience, there are several script that help to compile **Add Hours and Minutes** for various platforms.
 
 ## buildscript-webasm-release.sh
 
