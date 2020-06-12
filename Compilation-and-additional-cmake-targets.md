@@ -1,5 +1,7 @@
 ## 1. Compilation
 
+### 1.1 Standard compilations
+
 **Add Hours and Minutes** is a small Qt application that can be build on a standard Linux system. The build relies on **cmake**. The author uses Fedora Linux. Builds on Windows or MacOS hosts has never been attempted.
 
 On a standard Linux system, the following commands will build a desktop version of the app. The commands produce a single binary at **./src/addhoursandminuts** that links to Qt dynamically, but contains all the data required to run.
@@ -20,9 +22,14 @@ make -j5
 ./src/addhoursandminutes
 ```
 
-# 2. Other cmake targets
+### 1.2 Webassembly platforms notes
 
-## 2.1 Target: generatedSources
+As of the time of writing (Jun20), it seems that Qt does not support compilation for the webassembly platform with cmake. As a temporary workaround, cmake configures a qmake file, **src/addhoursandminites.pro**, that can be used to build the app for webassembly.
+
+
+## 2. Other cmake targets
+
+### 2.1 Target: generatedSources
 
 This subdirectories of generatedSources contain source files that have been
 generated from other sources, for instance icons in PNG format that have been
