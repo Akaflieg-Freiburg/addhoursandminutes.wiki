@@ -39,3 +39,23 @@ available on all platforms.
 
 There exists a special CMake target, **generatedSources** that re-builds the
 source files in this directory.
+
+### 2.2 Target: packaging-flatpak
+
+This creates two files in the directory packaging/flatpak
+
+- A json file with a flatpak build manifest
+
+- A tar.gz file containing the complete source tree
+
+```shell
+
+# Configure
+cmake ..
+
+# Build
+make -j5
+
+# Enjoy
+./src/addhoursandminutes
+```
