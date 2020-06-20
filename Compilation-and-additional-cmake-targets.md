@@ -40,22 +40,18 @@ available on all platforms.
 There exists a special CMake target, **generatedSources** that re-builds the
 source files in this directory.
 
-### 2.2 Target: packaging-flatpak
+### 2.2 Target: flatpak
 
-This creates two files in the directory packaging/flatpak
+This creates two files in the directory packaging/flatpak that are ready to be uploaded to flathub.
 
-- A json file with a flatpak build manifest
+- A flatpak build manifest: **de.akaflieg_freiburg.cavok.add_hours_and_minutes.json**
 
-- A tar.gz file containing the complete source tree
+- A tar.gz file containing the complete source tree: **addhoursandminutes-x.y.z.tar.gz**
 
-```shell
 
-# Configure
-cmake ..
+### 2.3 Target: flatpakBinary
 
-# Build
-make -j5
+This builds the target "flatpak", and then uses flatpak-builder to create a flatpak binary that can be run and installed. The command required to run the app will be shown once the binary has been created successfully.
 
-# Enjoy
-./src/addhoursandminutes
-```
+**WARNING:** The target uses the **flatpak** command to download and install an appropriate version of **org.kde.Sdk** in the user's account. This is a big download that might duplicate a system-wide installation.
+
