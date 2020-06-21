@@ -49,9 +49,14 @@ This creates two files in the directory packaging/flatpak that are ready to be u
 - A tar.gz file containing the complete source tree: **addhoursandminutes-x.y.z.tar.gz**
 
 
-### 2.3 Target: flatpakBinary
+### 2.3 Target: flatpak-binary
 
 This builds the target "flatpak", and then uses flatpak-builder to create a flatpak binary that can be run and installed. The command required to run the app will be shown once the binary has been created successfully.
 
 **WARNING:** The target uses the **flatpak** command to download and install an appropriate version of **org.kde.Sdk** in the user's account. This is a big download that might duplicate a system-wide installation.
+
+
+### 2.4 Target: publish-to-flathub
+
+This builds the target "flatpak-binary", and then upload all relevant files to flathub.org, where flathub will publish them. This target makes assumptions about the file system layout, requires access to the GIT repository at flathub, and is not expect to work anywhere except on the author's own machine.
 
