@@ -1,0 +1,3 @@
+- Homepage: link to privacy is broken
+- Update to Qt 6.2.1
+- Generate snap
