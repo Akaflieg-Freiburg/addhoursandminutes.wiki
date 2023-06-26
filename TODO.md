@@ -1,10 +1,9 @@
 ## New features
 
 - [ ] Add hints "more" to ScrollViews
-- [ ] Make it compile under Windows
 - [ ] Use QML type compiler
 
-## Google Play
+## Android
 
 - [ ] Update languages in the Play Store entry
 
@@ -12,3 +11,10 @@
 
 - [ ] Update languages in the AppStore entry
 - [ ] Add GitHub Action for compilation with iOS
+
+## Windows
+
+- [ ] Make it compile under Windows
+- [ ] Add GitHub Action for compilation with Windows
+- [ ] Use "Universal" style
+- [ ] Produce installer/updater
