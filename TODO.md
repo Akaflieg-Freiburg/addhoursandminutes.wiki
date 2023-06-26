@@ -2,6 +2,7 @@
 
 - [ ] Add hints "more" to ScrollViews
 - [ ] Make it compile under Windows
+- [ ] Use QML type compiler
 
 ## Google Play
 
