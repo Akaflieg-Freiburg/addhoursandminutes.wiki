@@ -5,6 +5,7 @@
   - [ ] https://stackoverflow.com/questions/1435953/how-can-i-pass-git-sha1-to-compiler-as-definition-using-cmake
 - [ ] Generate new screenshot for flathub and Google Play
 - [ ] Fix problems with webasm on Homepage
+- [ ] Setup fastlane
 
 ## Android
 
