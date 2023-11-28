@@ -1,7 +1,10 @@
-## New features
+## Build system
 
-- [ ] Add hints "more" to ScrollViews
-- [ ] Use QML type compiler
+- [ ] Consider 
+  - [ ] https://jonathanhamberg.com/post/cmake-embedding-git-hash
+  - [ ] https://stackoverflow.com/questions/1435953/how-can-i-pass-git-sha1-to-compiler-as-definition-using-cmake
+- [ ] Generate new screenshot for flathub and Google Play
+- [ ] Fix problems with webasm on Homepage
 
 ## Android
 
@@ -10,11 +13,7 @@
 ## iOS
 
 - [ ] Update languages in the AppStore entry
-- [ ] Add GitHub Action for compilation with iOS
 
-## Windows
+## WebASM
 
-- [ ] Make it compile under Windows
-- [ ] Add GitHub Action for compilation with Windows
-- [ ] Use "Universal" style
-- [ ] Produce installer/updater
+- [ ] Produce GitHub Action for webasm builds
